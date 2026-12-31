@@ -1,22 +1,27 @@
-I maintain [loadcap](https://github.com/Ibrahem-al/loadcap): a free local queue for builds and tests, for people who run several coding agents or terminals at once.
+I maintain [loadcap](https://github.com/Ibrahem-al/loadcap): a free local queue for builds and tests, for people who run several coding agents or terminals at once. It is young (first release in December 2026), and I know of no regular outside user yet.
 
-I also fix bugs in projects that other people use, with coding agents (Claude Code and Codex). Merged so far:
+I also fix bugs in projects that other people use, with coding agents (Claude Code and Codex). Each pull request names the AI tools used. [Merged so far](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AIbrahem-al+-user%3AIbrahem-al+-repo%3Aup-for-grabs%2Fup-for-grabs.net&type=pullrequests), all since 24 December 2026:
 
 | Project | What was wrong |
 |---|---|
 | [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
 | [pipenv](https://github.com/pypa/pipenv/pull/7101) | A script step with its own `PATH` ran the wrong command or none |
-| [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | Attributes without a value were reported as errors on native elements |
+| [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | On native elements, some attributes without a value, such as `alt`, were reported as errors |
 | [Kivy](https://github.com/kivy/kivy/pull/9779) | When no window could be created, the app ended and only its log said why. Now the app can catch the error |
+| [ZXing](https://github.com/zxing/zxing/pull/2275) | The time zone named in a calendar event was ignored, so the event could be hours off |
+| [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/10074) | An article tagged `C#` showed the tag `C`, and clicking it found nothing |
+| [tmuxinator](https://github.com/tmuxinator/tmuxinator/pull/1187) | The startup window wasn't selected when another window had the same name |
 | [recast](https://github.com/benjamn/recast/pull/1584) | Comments ended up inside the text of a template literal |
-| [svg.js](https://github.com/svgdotjs/svg.js/pull/1365) | `next()` and `prev()` stopped at whitespace between elements |
+| [svg.js](https://github.com/svgdotjs/svg.js/pull/1365) | `next()` and `prev()` gave the wrong element, or none, when there was whitespace between elements |
 | [D-Tale](https://github.com/man-group/dtale/pull/1003) | A date filter left out most of the last day |
 | [gdu](https://github.com/dundee/gdu/pull/890) | Totals were wrong after emptying a file with hard links |
 | [ezdxf](https://github.com/mozman/ezdxf/pull/1618) | Spline control points were drawn and measured as part of the line |
 | [fq](https://github.com/wader/fq/pull/1573) | Latin-1 text in PNG files was decoded wrongly |
-| [docstring_parser](https://github.com/rr-/docstring_parser/pull/252) | Google-style parameters written as a list weren't read |
-| [gomarkdown](https://github.com/gomarkdown/markdown/pull/509) | In a tight list, a reply slid into the block quote before it |
-| [HAPI](https://github.com/tiann/hapi/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Three fixes: Git reading the wrong repository, one account seeing the data of another, a finished turn shown as running |
-| [Gortex](https://github.com/zzet/gortex/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Five changes: "fix all" deleted unrelated code, and settings files could be lost during setup |
+| [openai-php](https://github.com/openai-php/client/pull/938) | A response with a function tool without parameters, which OpenAI's specification allows, ended in an error |
+| [UnPoller](https://github.com/unpoller/unpoller/pull/1208) | The default API key was ignored for local controllers |
+| [docstring_parser](https://github.com/rr-/docstring_parser/pull/252) | Google-style parameters written as a list kept the list marker in their names |
+| [gomarkdown](https://github.com/gomarkdown/markdown/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: when a list was written back as Markdown, a reply could become part of the quote above it, and a link in parentheses after bracketed text was lost |
+| [HAPI](https://github.com/tiann/hapi/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Three faults: Git could read the wrong repository, the next account in the same tab saw the usage data of the one before, and a finished turn was shown as running |
+| [Gortex](https://github.com/zzet/gortex/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Five changes, mainly for two faults: "fix all" deleted unrelated code, and settings files could be lost during setup |
 
 [worktrunk](https://github.com/max-sixty/worktrunk/commit/a462d131) added a recipe from [my report](https://github.com/max-sixty/worktrunk/issues/5335) to its docs: a lock that makes overlapping merges from several worktrees take turns.
