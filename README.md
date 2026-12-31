@@ -4,6 +4,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 
 | Project | What was wrong |
 |---|---|
+| [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
 | [pipenv](https://github.com/pypa/pipenv/pull/7101) | A script step with its own `PATH` ran the wrong command or none |
 | [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | Attributes without a value were reported as errors on native elements |
 | [Kivy](https://github.com/kivy/kivy/pull/9779) | When no window could be created, the app ended and only its log said why. Now the app can catch the error |
