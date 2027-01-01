@@ -11,6 +11,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 | [ZXing](https://github.com/zxing/zxing/pull/2275) | The time zone named in a calendar event was ignored, so the event could be hours off |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/10074) | An article tagged `C#` showed the tag `C`, and clicking it found nothing |
 | [tmuxinator](https://github.com/tmuxinator/tmuxinator/pull/1187) | The startup window wasn't selected when another window had the same name |
+| [SharpCompress](https://github.com/adamhathcock/sharpcompress/pull/1690) | Packing a flat image or a file of identical lines with BZip2 could take several seconds per block and make the file larger than necessary |
 | [Geocoder](https://github.com/alexreisner/geocoder/pull/1749) | For a point without an address, such as in the ocean, you got a result with nothing in it instead of none |
 | [recast](https://github.com/benjamn/recast/pull/1584) | Comments ended up inside the text of a template literal |
 | [svg.js](https://github.com/svgdotjs/svg.js/pull/1365) | `next()` and `prev()` gave the wrong element, or none, when there was whitespace between elements |
