@@ -6,6 +6,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 |---|---|
 | [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
 | [pipenv](https://github.com/pypa/pipenv/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: a script step with its own `PATH` ran the wrong command or none, and in projects with a `pyproject.toml`, `pipenv install "requests[socks]"` left out the packages of the extra |
+| [Filament](https://github.com/filamentphp/filament/pull/21652) | A column set to show a date and time by default, then changed to a plain date, could show the day before in time zones behind UTC |
 | [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | On native elements, some attributes without a value, such as `alt`, were reported as errors |
 | [Kivy](https://github.com/kivy/kivy/pull/9779) | When no window could be created, the app ended and only its log said why. Now the app can catch the error |
 | [ZXing](https://github.com/zxing/zxing/pull/2275) | The time zone named in a calendar event was ignored, so the event could be hours off |
