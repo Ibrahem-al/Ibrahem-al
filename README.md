@@ -8,6 +8,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 | [pipenv](https://github.com/pypa/pipenv/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: a script step with its own `PATH` ran the wrong command or none, and in projects with a `pyproject.toml`, `pipenv install "requests[socks]"` left out the packages of the extra |
 | [Filament](https://github.com/filamentphp/filament/pull/21652) | A column set to show a date and time by default, then changed to a plain date, could show the day before in time zones behind UTC |
 | [Learn Git Branching](https://github.com/pcottle/learnGitBranching/pull/1575) | A rebase with nothing left to replay ended in an error instead of moving the branch, as Git does |
+| [Ginkgo](https://github.com/onsi/ginkgo/pull/1750) | `ginkgo watch` crashed when a folder of tests went away and came back, for example after switching Git branches |
 | [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | On native elements, some attributes without a value, such as `alt`, were reported as errors |
 | [Kivy](https://github.com/kivy/kivy/pull/9779) | When no window could be created, the app ended and only its log said why. Now the app can catch the error |
 | [ZXing](https://github.com/zxing/zxing/pull/2275) | The time zone named in a calendar event was ignored, so the event could be hours off |
@@ -18,6 +19,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 | [recast](https://github.com/benjamn/recast/pull/1584) | Comments ended up inside the text of a template literal |
 | [svg.js](https://github.com/svgdotjs/svg.js/pull/1365) | `next()` and `prev()` gave the wrong element, or none, when there was whitespace between elements |
 | [D-Tale](https://github.com/man-group/dtale/pull/1003) | A date filter left out most of the last day |
+| [canmatrix](https://github.com/ebroecker/canmatrix/pull/1130) | Comments of several lines in DBC files lost their blank lines, indentation and quoted text |
 | [gdu](https://github.com/dundee/gdu/pull/890) | Totals were wrong after emptying a file with hard links |
 | [ezdxf](https://github.com/mozman/ezdxf/pull/1618) | Spline control points were drawn and measured as part of the line |
 | [fq](https://github.com/wader/fq/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: Latin-1 text in PNG files was decoded wrongly, and file names in tar archives lost the spaces at their ends |
