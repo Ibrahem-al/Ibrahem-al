@@ -7,6 +7,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 | [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
 | [pipenv](https://github.com/pypa/pipenv/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: a script step with its own `PATH` ran the wrong command or none, and in projects with a `pyproject.toml`, `pipenv install "requests[socks]"` left out the packages of the extra |
 | [Filament](https://github.com/filamentphp/filament/pull/21652) | A column set to show a date and time by default, then changed to a plain date, could show the day before in time zones behind UTC |
+| [Learn Git Branching](https://github.com/pcottle/learnGitBranching/pull/1575) | A rebase with nothing left to replay ended in an error instead of moving the branch, as Git does |
 | [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | On native elements, some attributes without a value, such as `alt`, were reported as errors |
 | [Kivy](https://github.com/kivy/kivy/pull/9779) | When no window could be created, the app ended and only its log said why. Now the app can catch the error |
 | [ZXing](https://github.com/zxing/zxing/pull/2275) | The time zone named in a calendar event was ignored, so the event could be hours off |
@@ -19,7 +20,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 | [D-Tale](https://github.com/man-group/dtale/pull/1003) | A date filter left out most of the last day |
 | [gdu](https://github.com/dundee/gdu/pull/890) | Totals were wrong after emptying a file with hard links |
 | [ezdxf](https://github.com/mozman/ezdxf/pull/1618) | Spline control points were drawn and measured as part of the line |
-| [fq](https://github.com/wader/fq/pull/1573) | Latin-1 text in PNG files was decoded wrongly |
+| [fq](https://github.com/wader/fq/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: Latin-1 text in PNG files was decoded wrongly, and file names in tar archives lost the spaces at their ends |
 | [openai-php](https://github.com/openai-php/client/pull/938) | A response with a function tool without parameters, which OpenAI's specification allows, ended in an error |
 | [UnPoller](https://github.com/unpoller/unpoller/pull/1208) | The default API key was ignored for local controllers |
 | [docstring_parser](https://github.com/rr-/docstring_parser/pull/252) | Google-style parameters written as a list kept the list marker in their names |
