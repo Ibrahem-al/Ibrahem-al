@@ -9,6 +9,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 | [Filament](https://github.com/filamentphp/filament/pull/21652) | A column set to show a date and time by default, then changed to a plain date, could show the day before in time zones behind UTC |
 | [Learn Git Branching](https://github.com/pcottle/learnGitBranching/pull/1575) | A rebase with nothing left to replay ended in an error instead of moving the branch, as Git does |
 | [Ginkgo](https://github.com/onsi/ginkgo/pull/1750) | `ginkgo watch` crashed when a folder of tests went away and came back, for example after switching Git branches |
+| [CakePHP](https://github.com/cakephp/cakephp/pull/20178) | The HTTP client couldn't log in with digest authentication at servers that offer several options |
 | [Vue language tools](https://github.com/vuejs/language-tools/pull/6563) | On native elements, some attributes without a value, such as `alt`, were reported as errors |
 | [Kivy](https://github.com/kivy/kivy/pull/9779) | When no window could be created, the app ended and only its log said why. Now the app can catch the error |
 | [ZXing](https://github.com/zxing/zxing/pull/2275) | The time zone named in a calendar event was ignored, so the event could be hours off |
