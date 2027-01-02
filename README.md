@@ -6,6 +6,7 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 |---|---|
 | [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
 | [pipenv](https://github.com/pypa/pipenv/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: a script step with its own `PATH` ran the wrong command or none, and in projects with a `pyproject.toml`, `pipenv install "requests[socks]"` left out the packages of the extra |
+| [Rhai](https://github.com/rhaiscript/rhai/pull/1336) | Inserting text into an empty string range could duplicate characters when the end came before the start |
 | [electerm](https://github.com/electerm/electerm/pull/5280) | Deleting a link to an FTP folder could delete the files in the folder it pointed to |
 | [croc](https://github.com/schollz/croc/pull/1604) | Empty files that were sent lost their date: they arrived with the time of the transfer |
 | [Filament](https://github.com/filamentphp/filament/pull/21652) | A column set to show a date and time by default, then changed to a plain date, could show the day before in time zones behind UTC |
