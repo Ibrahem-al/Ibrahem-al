@@ -4,8 +4,15 @@ I also fix bugs in projects that other people use, with coding agents (Claude Co
 
 | Project | What was wrong |
 |---|---|
+| [AWS CLI Agent Orchestrator](https://github.com/awslabs/cli-agent-orchestrator/pull/2296) | Added a build-queue integration example so parallel worker agents do not overload one machine |
+| [calibre](https://github.com/kovidgoyal/calibre/pull/3792) | `calibredb set_metadata` left `title_sort` and `author_sort` stale when changing a book's title or authors |
+| [go-micro](https://github.com/micro/go-micro/pull/5177) | Added `env.AsString()` so numeric-looking environment values such as `0123` keep their exact string representation |
+| [qsv](https://github.com/dathere/qsv/pull/5309) | `qsv edit --in-place` dropped custom delimiters and Snappy compression when writing the file back |
+| [hotkeys-js](https://github.com/jaywcjlove/hotkeys-js/pull/586) | `alt+digit` shortcuts failed on macOS keyboard layouts that type brackets with Option+digit |
+| [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service/pull/2613) | Hook installation overwrote an unreadable `settings.json` instead of leaving the user's file intact |
+| [OpenComic](https://github.com/ollm/OpenComic/pull/766) | EPUB images with percent-encoded file paths failed to extract |
 | [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler/pull/355) | Decompiling ActionScript could emit `continue` inside a `do..while` loop where it would skip the loop condition |
-| [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
+| [Pake](https://github.com/tw93/Pake/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: an app made from a private or ported address never got the site's icon, and small SVG icons were rasterized before upscaling so app icons came out blurred |
 | [pipenv](https://github.com/pypa/pipenv/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: a script step with its own `PATH` ran the wrong command or none, and in projects with a `pyproject.toml`, `pipenv install "requests[socks]"` left out the packages of the extra |
 | [Slonik](https://github.com/gajus/slonik/pull/859) | Building a cache key could fail when query parameters contained JavaScript bigint values |
 | [Markmap](https://github.com/markmap/markmap/pull/404) | When text wrapped, an opening bracket could get stranded at the end of a line |
