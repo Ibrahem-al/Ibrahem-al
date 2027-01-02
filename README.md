@@ -1,9 +1,10 @@
 I maintain [loadcap](https://github.com/Ibrahem-al/loadcap): a free local queue for builds and tests, for people who run several coding agents or terminals at once. It is young (first release in December 2026), and I know of no regular outside user yet.
 
-I also fix bugs in projects that other people use, with coding agents (Claude Code and Codex). Each pull request names the AI tools used. [Merged so far](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AIbrahem-al+-user%3AIbrahem-al+-repo%3Aup-for-grabs%2Fup-for-grabs.net&type=pullrequests), all since 24 December 2026:
+I also fix bugs in projects that other people use, with coding agents (Claude Code, Codex and Gemini). Each pull request names the AI tools used. [Merged so far](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AIbrahem-al+-user%3AIbrahem-al+-repo%3Aup-for-grabs%2Fup-for-grabs.net&type=pullrequests), all since 24 December 2026:
 
 | Project | What was wrong |
 |---|---|
+| [JPEXS Free Flash Decompiler](https://github.com/jindrapetrik/jpexs-decompiler/pull/355) | Decompiling ActionScript could emit `continue` inside a `do..while` loop where it would skip the loop condition |
 | [Pake](https://github.com/tw93/Pake/pull/1501) | An app made from a private address, or from one with a port, never got the site's own icon |
 | [pipenv](https://github.com/pypa/pipenv/pulls?q=is%3Apr+is%3Amerged+author%3AIbrahem-al) | Two faults: a script step with its own `PATH` ran the wrong command or none, and in projects with a `pyproject.toml`, `pipenv install "requests[socks]"` left out the packages of the extra |
 | [Slonik](https://github.com/gajus/slonik/pull/859) | Building a cache key could fail when query parameters contained JavaScript bigint values |
